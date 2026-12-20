@@ -1,5 +1,5 @@
 # kichikuchi のアプリ
 
-## C-Lab
+## C-Labo
 - [プライバシーポリシー](c-lab/)
 - [サポート](c-lab/support.html)
